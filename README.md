@@ -70,22 +70,22 @@
 <table>
 <tr>
 <td align="center" width="160">
-<img src="https://raw.githubusercontent.com/basmilius/weather-icons/dev/production/fill/svg/overcast-day.svg" width="80" /><br/>
-<strong>56°F</strong><br/>
+<img src="https://raw.githubusercontent.com/basmilius/weather-icons/dev/production/fill/svg/overcast-night.svg" width="80" /><br/>
+<strong>52°F</strong><br/>
 <sub>Overcast</sub><br/>
-<sub>Feels like 52°F</sub>
+<sub>Feels like 47°F</sub>
 </td>
 <td align="left">
 <strong style="font-size:1.1em">📍 Menlo Park, CA</strong><br/>
-<sub>💨 Wind: 12 mph · 💧 Humidity: 65%</sub><br/>
+<sub>💨 Wind: 11 mph · 💧 Humidity: 74%</sub><br/>
 <sub>🌡️ High: 57°F · Low: 38°F</sub><br/><br/>
 <strong>3-Day Forecast:</strong><br/>
 <sub>
 Thu: 🌧️ 57°F / 38°F · 
-Fri: 🌧️ 58°F / 48°F · 
-Sat: 🌧️ 59°F / 46°F
+Fri: 🌧️ 59°F / 47°F · 
+Sat: 🌧️ 58°F / 47°F
 </sub><br/>
-<sub><i>Updated: Thu Dec 24, 1:11 PM PST</i></sub>
+<sub><i>Updated: Thu Dec 24, 6:17 PM PST</i></sub>
 </td>
 </tr>
 </table>
